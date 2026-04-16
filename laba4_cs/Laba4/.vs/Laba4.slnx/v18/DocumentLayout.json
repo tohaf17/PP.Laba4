@@ -3,28 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{79DA8431-719A-459C-91AA-29620288CB4B}|Laba4_2waiters\\Laba4_counter.csproj|c:\\users\\filip\\onedrive\\desktop\\2 term\\pop\\laba4\\laba4_cs\\laba4\\laba4_2waiters\\philosopher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{79DA8431-719A-459C-91AA-29620288CB4B}|Laba4_2waiters\\Laba4_counter.csproj|solutionrelative:laba4_2waiters\\philosopher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EB1446AA-35EE-E9DC-7B77-E19BC67E77B8}|Laba4\\Laba4.csproj|c:\\users\\filip\\onedrive\\desktop\\2 term\\pop\\laba4\\laba4_cs\\laba4\\laba4\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB1446AA-35EE-E9DC-7B77-E19BC67E77B8}|Laba4\\Laba4.csproj|solutionrelative:laba4\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EB1446AA-35EE-E9DC-7B77-E19BC67E77B8}|Laba4\\Laba4.csproj|c:\\users\\filip\\onedrive\\desktop\\2 term\\pop\\laba4\\laba4_cs\\laba4\\laba4\\philosopher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB1446AA-35EE-E9DC-7B77-E19BC67E77B8}|Laba4\\Laba4.csproj|solutionrelative:laba4\\philosopher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{79DA8431-719A-459C-91AA-29620288CB4B}|Laba4_2waiters\\Laba4_counter.csproj|c:\\users\\filip\\onedrive\\desktop\\2 term\\pop\\laba4\\laba4_cs\\laba4\\laba4_2waiters\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{79DA8431-719A-459C-91AA-29620288CB4B}|Laba4_2waiters\\Laba4_counter.csproj|solutionrelative:laba4_2waiters\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{79DA8431-719A-459C-91AA-29620288CB4B}|Laba4_2waiters\\Laba4_counter.csproj|c:\\users\\filip\\onedrive\\desktop\\2 term\\pop\\laba4\\laba4_cs\\laba4\\laba4_2waiters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{79DA8431-719A-459C-91AA-29620288CB4B}|Laba4_2waiters\\Laba4_counter.csproj|solutionrelative:laba4_2waiters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB1446AA-35EE-E9DC-7B77-E19BC67E77B8}|Laba4\\Laba4.csproj|c:\\users\\filip\\onedrive\\desktop\\2 term\\pop\\laba4\\laba4_cs\\laba4\\laba4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB1446AA-35EE-E9DC-7B77-E19BC67E77B8}|Laba4\\Laba4.csproj|solutionrelative:laba4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 171,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,80 +30,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Table.cs",
-              "DocumentMoniker": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4_2waiters\\Table.cs",
-              "RelativeDocumentMoniker": "Laba4_2waiters\\Table.cs",
-              "ToolTip": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4_2waiters\\Table.cs",
-              "RelativeToolTip": "Laba4_2waiters\\Table.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T07:09:24.016Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4_2waiters\\Program.cs",
-              "RelativeDocumentMoniker": "Laba4_2waiters\\Program.cs",
-              "ToolTip": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4_2waiters\\Program.cs",
-              "RelativeToolTip": "Laba4_2waiters\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T07:09:15.038Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Philosopher.cs",
-              "DocumentMoniker": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4_2waiters\\Philosopher.cs",
-              "RelativeDocumentMoniker": "Laba4_2waiters\\Philosopher.cs",
-              "ToolTip": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4_2waiters\\Philosopher.cs",
-              "RelativeToolTip": "Laba4_2waiters\\Philosopher.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBIAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T07:09:03.108Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "Table.cs",
               "DocumentMoniker": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4\\Table.cs",
               "RelativeDocumentMoniker": "Laba4\\Table.cs",
               "ToolTip": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4\\Table.cs",
               "RelativeToolTip": "Laba4\\Table.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T07:01:13.198Z",
+              "WhenOpened": "2026-04-16T08:47:20.052Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4\\Program.cs",
-              "RelativeDocumentMoniker": "Laba4\\Program.cs",
-              "ToolTip": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4\\Program.cs",
-              "RelativeToolTip": "Laba4\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T07:01:07.194Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Philosopher.cs",
               "DocumentMoniker": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4\\Philosopher.cs",
               "RelativeDocumentMoniker": "Laba4\\Philosopher.cs",
               "ToolTip": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba4\\laba4_cs\\Laba4\\Laba4\\Philosopher.cs",
               "RelativeToolTip": "Laba4\\Philosopher.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBUAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-16T07:00:57.286Z",
+              "WhenOpened": "2026-04-16T08:47:15.462Z",
               "EditorCaption": ""
             }
           ]

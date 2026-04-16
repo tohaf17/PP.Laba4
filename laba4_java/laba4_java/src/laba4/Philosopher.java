@@ -2,14 +2,23 @@ package laba4;
 
 public class Philosopher implements Runnable {
     private final Table table;
-    private final int leftFork, rightFork;
+    private final int firstFork, secondFork;
     private final int id;
 
     public Philosopher(int id, Table table) {
         this.id = id;
         this.table = table;
-        this.leftFork = id;
-        this.rightFork = (id + 1) % 5;
+        int leftFork = id;
+        int rightFork = (id + 1) % 5;
+        if(id==4){
+            firstFork=rightFork;
+            secondFork=leftFork;
+
+        }
+        else{
+            firstFork=leftFork;
+            secondFork=rightFork;
+        }
     }
 
     @Override
@@ -19,24 +28,22 @@ public class Philosopher implements Runnable {
                 System.out.println("Philosopher " + id + " is thinking.");
                 Thread.sleep(500);
 
-                table.askWaiter();
+                table.getFork(firstFork);
+                System.out.println("Philosopher " + id + " picked up left fork " + firstFork);
 
-                table.getFork(leftFork);
-                System.out.println("Philosopher " + id + " picked up left fork " + leftFork);
-
-                table.getFork(rightFork);
-                System.out.println("Philosopher " + id + " picked up right fork " + rightFork);
+                table.getFork(secondFork);
+                System.out.println("Philosopher " + id + " picked up right fork " + secondFork);
 
                 System.out.println("Philosopher " + id + " is eating");
                 Thread.sleep(1000);
 
-                table.putFork(leftFork);
-                System.out.println("Philosopher " + id + " put down left fork " + leftFork);
+                table.putFork(secondFork);
+                System.out.println("Philosopher " + id + " put down left fork " + secondFork);
 
-                table.putFork(rightFork);
-                System.out.println("Philosopher " + id + " put down right fork " + rightFork);
+                table.putFork(firstFork);
+                System.out.println("Philosopher " + id + " put down right fork " + secondFork);
 
-                table.releaseWaiter();
+
             }
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();

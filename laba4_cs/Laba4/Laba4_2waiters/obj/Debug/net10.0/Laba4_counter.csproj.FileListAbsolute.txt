@@ -12,3 +12,4 @@ C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\o
 C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.pdb
 C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.genruntimeconfig.cache
 C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\ref\Laba4_counter.dll
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.sourcelink.json

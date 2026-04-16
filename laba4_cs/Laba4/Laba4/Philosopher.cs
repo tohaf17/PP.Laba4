@@ -7,15 +7,25 @@ namespace Laba4
     public class Philosopher
     {
         private readonly Table table;
-        private readonly int leftFork,rightFork;
+        private readonly int firstFork,secondFork;
         private readonly int id;
 
         public Philosopher(int id, Table table)
         {
             this.id = id;
             this.table = table;
-            leftFork = id;
-            rightFork = (id + 1) % 5;
+            int leftFork = id;
+            int rightFork = (id + 1) % 5;
+            if (id == 4)
+            {
+                firstFork = rightFork;
+                secondFork = leftFork;
+            }
+            else
+            {
+                firstFork = leftFork;
+                secondFork = rightFork;
+            }
         }
         public void Start()
         {
@@ -23,20 +33,19 @@ namespace Laba4
             {
                 Console.WriteLine($"Philosopher {id} is thinking.");
                 Thread.Sleep(500);
-                table.AskWaiter();
+                
 
-                table.GetFork(leftFork);
-                Console.WriteLine($"Philosopher {id} picked up left fork {leftFork}");
-                table.GetFork(rightFork);
-                Console.WriteLine($"Philosopher {id} picked up right fork {rightFork}");
+                table.GetFork(firstFork);
+                Console.WriteLine($"Philosopher {id} picked up first fork {firstFork}");
+                table.GetFork(secondFork);
+                Console.WriteLine($"Philosopher {id} picked up second fork {secondFork}");
                 Console.WriteLine($"Philosopher {id} is eatting");
                 Thread.Sleep(1000);
-                table.PutFork(leftFork);
-                Console.WriteLine($"Philosopher {id} put down left fork {leftFork}");
-                table.PutFork(rightFork);
-                Console.WriteLine($"Philosopher {id} put down right fork {rightFork}");
+                table.PutFork(secondFork);
+                Console.WriteLine($"Philosopher {id} put down second fork {secondFork}");
+                table.PutFork(firstFork);
+                Console.WriteLine($"Philosopher {id} put down first fork {firstFork}");
 
-                table.ReleaseWaiter();
             }   
         }
     }

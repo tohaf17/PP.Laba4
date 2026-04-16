@@ -3,8 +3,7 @@ namespace Laba4
 {
     public class Table
     {
-        private readonly Semaphore[] forks=new Semaphore[5];
-        private readonly Semaphore waiter=new Semaphore(4,4);
+        private readonly Semaphore[] forks = new Semaphore[5];
 
         public Table()
         {
@@ -12,10 +11,7 @@ namespace Laba4
             {
                 forks[i] = new Semaphore(1, 1);
             }
-
         }
-        public void AskWaiter()=>waiter.WaitOne();
-        public void ReleaseWaiter()=>waiter.Release();
         public void GetFork(int forkId)=>forks[forkId].WaitOne();
         public void PutFork(int forkId)=>forks[forkId].Release();
 
