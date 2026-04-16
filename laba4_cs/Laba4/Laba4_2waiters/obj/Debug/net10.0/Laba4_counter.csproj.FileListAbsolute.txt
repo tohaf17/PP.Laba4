@@ -1,0 +1,14 @@
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\bin\Debug\net10.0\Laba4_counter.exe
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\bin\Debug\net10.0\Laba4_counter.deps.json
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\bin\Debug\net10.0\Laba4_counter.runtimeconfig.json
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\bin\Debug\net10.0\Laba4_counter.dll
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\bin\Debug\net10.0\Laba4_counter.pdb
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.AssemblyInfoInputs.cache
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.AssemblyInfo.cs
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.csproj.CoreCompileInputs.cache
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.dll
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\refint\Laba4_counter.dll
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.pdb
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\Laba4_counter.genruntimeconfig.cache
+C:\Users\filip\OneDrive\Desktop\2 term\POP\Laba4\laba4_cs\Laba4\Laba4_2waiters\obj\Debug\net10.0\ref\Laba4_counter.dll
